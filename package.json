@@ -1,0 +1,14 @@
+{
+  "name": "discord-moderation-bot",
+  "version": "2.0.0",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.26.4",
+    "dotenv": "^16.6.1",
+    "express": "^4.22.2",
+    "node-schedule": "^2.1.1"
+  }
+}
